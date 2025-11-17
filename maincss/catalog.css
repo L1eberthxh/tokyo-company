@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    pad: 0;
+}
+
+
+.icon-styles3{  
+padding-right: 150px;
+}
+.icon-stl{
+    display: flex;
+    flex-direction: row;
+    margin: 80px 100px;
+    justify-content: center;
+    text-align: center;
+}
+
